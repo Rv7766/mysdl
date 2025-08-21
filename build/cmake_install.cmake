@@ -1,4 +1,4 @@
-# Install script for directory: /home/rv/SDL2 Simple Directmedia Layer/repo/mysdl
+# Install script for directory: /home/rv/Desktop/Study/Learning Journey's/Recent_ones/sdl/repo/mysdl
 
 # Set the install prefix
 if(NOT DEFINED CMAKE_INSTALL_PREFIX)
@@ -50,5 +50,5 @@ endif()
 
 string(REPLACE ";" "\n" CMAKE_INSTALL_MANIFEST_CONTENT
        "${CMAKE_INSTALL_MANIFEST_FILES}")
-file(WRITE "/home/rv/SDL2 Simple Directmedia Layer/repo/mysdl/build/${CMAKE_INSTALL_MANIFEST}"
+file(WRITE "/home/rv/Desktop/Study/Learning Journey's/Recent_ones/sdl/repo/mysdl/build/${CMAKE_INSTALL_MANIFEST}"
      "${CMAKE_INSTALL_MANIFEST_CONTENT}")
