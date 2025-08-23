@@ -43,3 +43,80 @@ To resolve following type of issue
 
                                                                              (cmd)  (standard flag) (sourcefile.name)   (objectfile flag)   (obj_filename)  (linking sdl library)
 
+
+
+
+2. Lecture 2
+
+
+
+To check highest level of OpenGL you could support and check other info about openGL programming
+
+cmd: glxinfo 
+
+To check highest level of OpenGL you could support
+
+cmd: glxinfo | grep "version"
+
+
+To check which Video Card you have 
+
+cmd:lspci
+
+    {will list the components of pci slots in your machine}
+
+
+To see specific limits of your card
+
+cmd:glxinfo -l
+
+
+To search a sdl library in apt
+
+
+cmd:apt search libsdl 
+
+{
+    will show you the various packages and tell you whether or not it is installed
+}
+
+
+To check and find the name of the sdl library you need to install. So that you can program in sdl
+
+cmd:apt search libsdl2
+
+{install the *-dev package}
+
+
+To check and find the name of the sdl library you need to install. So that you can program in sdl ( in smaller listing)
+
+cmd:apt-cache search libsdl2
+
+{will show the packages details in smaller listing}
+
+
+
+
+
+To include a header file while compiling using g++ (glad.h is present in the subdirectory of main.cpp file)
+
+cmd:g++ main.cpp -I./glad/include
+
+To include (glad.c) type file present in the subdirectory of main.cpp file.
+
+cmd:g++ main.cpp ./glad/src/glad.c -I./glad/include
+
+To link in sdl2 library
+
+cmd:g++ main.cpp ./glad/src/glad.c -I./glad/include -lSDL2
+
+To check or echo out the path or places at which the compiler will look for the -lSDL2 (static or dynamic library in your machine)
+
+cmd: echo $PATH
+
+
+To change or set the name of output file in g++ to 'test'
+
+cmd:g++ main.cpp ./glad/src/glad.c -o test -I./glad/include -lSDL2
+
+
