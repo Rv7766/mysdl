@@ -1,0 +1,45 @@
+1.  Lecture
+
+To install sdl2 library so that you can use (#include< SDL2/SDL.h> in your source code file
+
+    sudo  apt install libsdl2-dev
+
+To install cmake 
+
+    sudo apt install cmake
+
+To install g++
+
+    sudo apt install g++
+
+To resolve issue related to g++ not able to find sdl.h header file
+
+
+    {main.cpp:3:9: fatal error: SDL.h: No such file or directory
+    3 | #include<SDL.h>
+      |         ^~~~~~~
+    compilation terminated.
+    }
+
+ write{} in your .cpp file:
+
+      {#include<SDL2/SDL.h>
+
+      }
+
+
+To resolve following type of issue
+
+    {
+        rv@rv:~/Desktop/Study/Learning Journey's/Recent_ones/sdl/repo/mysdl$ g++ -std=c++17 main.cpp -o prog
+        /usr/bin/ld: /tmp/ccvyiTEl.o: in function `main':
+        main.cpp:(.text+0xe): undefined reference to `SDL_Init'
+        /usr/bin/ld: main.cpp:(.text+0x33): undefined reference to `SDL_GetError'
+        collect2: error: ld returned 1 exit status
+    }
+
+
+    cmd:rv@rv:~/Desktop/Study/Learning Journey's/Recent_ones/sdl/repo/mysdl$ g++    -std=c++17      main.cpp            -o                   prog           -lSDL2
+
+                                                                             (cmd)  (standard flag) (sourcefile.name)   (objectfile flag)   (obj_filename)  (linking sdl library)
+
